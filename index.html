@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tienda de Ropa</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+  <div class="container">
+
+    <a class="navbar-brand" href="#home">
+      <img src="/imagenes/Oryven logo.png" width="80"> ORYVEN
+    </a>
+
+    <ul class="navbar-nav mx-auto">
+      <li><a class="nav-link" href="#home"><i class="bi bi-house-door-fill me-2"></i>Inicio</a></li>
+      <li><a class="nav-link" href="#productos"><i class="bi bi-bag-fill me-2"></i>Productos</a></li>
+      <li><a class="nav-link" href="#nosotros"><i class="bi bi-people-fill me-2"></i>Nosotros</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<div id="home"></div>
+<div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="/imagenes/carrusel01.jpeg" class="d-block w-100">
+    </div>
+
+    <div class="carousel-item">
+      <img src="/imagenes/carrusel02.jpeg" class="d-block w-100">
+    </div>
+
+    <div class="carousel-item">
+      <img src="/imagenes/carrusel03.jpeg" class="d-block w-100">
+    </div>
+
+  </div>
+</div>
+
+
+<section id="productos" class="py-5 container">
+  <h2 class="mb-4 text-center">Nuestros Productos</h2>
+
+  <div class="row text-center">
+
+    <div class="col-md-4">
+      <img src="/imagenes/ropa01.jpeg" class="img-fluid mb-3">
+      <h5>Outfit Moderno</h5>
+      <p>Vestimenta moderna para cita o evento especial con un diseño neutral esclusivo.</p>
+    </div>
+
+    <div class="col-md-4">
+      <img src="/imagenes/ropa02.jpeg" class="img-fluid mb-3">
+      <h5>Vestido Altamente Femenino</h5>
+      <p>Diseño espectacular acto para tiempo de campo, verano, etc, un diseño comun pero con detalles resaltante.</p>
+    </div>
+
+    <div class="col-md-4">
+      <img src="/imagenes/ropa03.jpeg" class="img-fluid mb-3">
+      <h5>Vestimenta Semi Formal</h5>
+      <p>Una vestimenta acto para evento, para trabajo, etc, el estilo y diseño hacen pacto con la vida de cada uno.</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<section id="nosotros" class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Nosotros</h2>
+
+    <div class="row d-flex align-items-center">
+      
+      <div class="col-md-6">
+        <p>
+          Oryven es la casa donde la moda femenina se vuelve movimiento. Aquí la tendencia no se copia: se construye. Cada prenda nace pensando en mujeres que lideran su propio camino, que mezclan lo clásico con lo atrevido, lo suave con lo estratégico.
+          Nuestro ADN es simple: calidad real, estilo sin excusas y detalles que cuentan historias. Apostamos por piezas modernas, versátiles y hechas para durar, porque la elegancia de verdad no necesita ruidos, solo intención.
+        </p>
+      </div>
+
+      <div class="col-md-6">
+        <img src="/imagenes/tienda.jpeg" class="img-fluid rounded">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<div class="container my-5 pt-5">
+<h2>Nuevas Modelos 2025</h2>
+
+<table class="table table-warning table-hover">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Modelo</th>
+      <th>Precio</th>
+    </tr>
+  </thead>
+  <tbody>
+
+    <tr><td>1</td><td>Aura Street Lux Set</td><td>S/ 179.00</td></tr>
+    <tr><td>2</td><td>Étere Silk Cargo Dress</td><td>S/ 159.00</td></tr>
+
+  </tbody>
+</table>
+</div>
+
+
+<div class="container">
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#ModalRegistrarProducto">
+  Registrar compra! 
+</button>
+</div>
+
+
+
+<div class="modal fade" id="ModalRegistrarProducto" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5>Registrar Compra</h5>
+      </div>
+
+      <div class="modal-body">
+
+        <div class="row">
+          <div class="col">
+            <input type="text" id="producto" placeholder="Modelo" class="form-control">
+          </div>
+          <div class="col">
+            <input type="number" id="precio" placeholder="Precio" class="form-control">
+          </div>
+        </div>
+
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-warning" onclick="confirmarEliminacion()">Eliminar</button>
+        <button class="btn btn-primary" onclick="guardar()">Guardar</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<script src="/Js/app.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
